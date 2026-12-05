@@ -311,23 +311,20 @@ class XiangqiBoard:
                 tr += dr
                 tc += dc
 
-        # 2. Horse ('H') attacks: check all 8 knight-move offsets and their orthogonal leg
+        # 2. Horse ('H') attacks: check all 8 knight-move offsets and their leg next to the horse
         horse_jumps = (
-            (-2, -1), (-2, 1),
-            (2, -1),  (2, 1),
-            (-1, -2), (1, -2),
-            (-1, 2),  (1, 2),
+            (-2, -1, -1, -1), (-2, 1, -1, 1),
+            (2, -1, 1, -1),   (2, 1, 1, 1),
+            (-1, -2, -1, -1), (1, -2, 1, -1),
+            (-1, 2, -1, 1),   (1, 2, 1, 1),
         )
-        for dr, dc in horse_jumps:
+        for dr, dc, lr, lc in horse_jumps:
             hr, hc = gr + dr, gc + dc
             if self.in_bounds(hr, hc):
                 piece = self.grid[hr][hc]
                 if piece is not None and piece[0] == opp_color and piece[1] == "H":
-                    leg_r = gr + dr // 2
-                    leg_c = gc + dc // 2
-                    if self.grid[leg_r][leg_c] is None:
+                    if self.grid[gr + lr][gc + lc] is None:
                         return True
-
         return False
 
     def get_legal_moves(self, color: Optional[str] = None) -> List[Move]:

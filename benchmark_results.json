@@ -1,0 +1,122 @@
+{
+  "budget": "Depth 2",
+  "unique_openings": 5,
+  "table2": [
+    {
+      "config": "Alpha-Beta Only (Unordered)",
+      "positions": 5,
+      "d2_avg_nodes": 579.2,
+      "d3_avg_nodes": 18108.4,
+      "d3_avg_tt_hits": 0.0,
+      "d3_avg_time_s": 3.365
+    },
+    {
+      "config": "Alpha-Beta + Move Ordering",
+      "positions": 5,
+      "d2_avg_nodes": 206.0,
+      "d3_avg_nodes": 2887.4,
+      "d3_avg_tt_hits": 0.0,
+      "d3_avg_time_s": 0.487
+    },
+    {
+      "config": "Alpha-Beta + Ordering + TT",
+      "positions": 5,
+      "d2_avg_nodes": 206.0,
+      "d3_avg_nodes": 2712.0,
+      "d3_avg_tt_hits": 784.2,
+      "d3_avg_time_s": 0.365
+    },
+    {
+      "config": "Full Search (+ Quiescence)",
+      "positions": 5,
+      "d2_avg_nodes": 488.2,
+      "d3_avg_nodes": 2391.6,
+      "d3_avg_tt_hits": 577.4,
+      "d3_avg_time_s": 0.351
+    }
+  ],
+  "table3": [
+    {
+      "opponent": "Random Move Baseline",
+      "games": 10,
+      "wdl": "7-3-0",
+      "score_pct": 85.0,
+      "elo_diff": "+301.3",
+      "avg_plies": 42.1
+    },
+    {
+      "opponent": "Material-Only Baseline",
+      "games": 10,
+      "wdl": "5-5-0",
+      "score_pct": 75.0,
+      "elo_diff": "+190.8",
+      "avg_plies": 56.7
+    },
+    {
+      "opponent": "Without Quiescence Search",
+      "games": 10,
+      "wdl": "7-3-0",
+      "score_pct": 85.0,
+      "elo_diff": "+301.3",
+      "avg_plies": 63.6
+    },
+    {
+      "opponent": "Without Piece-Square Tables",
+      "games": 10,
+      "wdl": "0-9-1",
+      "score_pct": 45.0,
+      "elo_diff": "-34.9",
+      "avg_plies": 75.8
+    },
+    {
+      "opponent": "Without Dynamic Phase Scaling",
+      "games": 10,
+      "wdl": "2-8-0",
+      "score_pct": 60.0,
+      "elo_diff": "+70.4",
+      "avg_plies": 76.5
+    },
+    {
+      "opponent": "Without King Safety",
+      "games": 10,
+      "wdl": "0-7-3",
+      "score_pct": 35.0,
+      "elo_diff": "-107.5",
+      "avg_plies": 77.6
+    },
+    {
+      "opponent": "Without Mobility and Board Control",
+      "games": 10,
+      "wdl": "5-5-0",
+      "score_pct": 75.0,
+      "elo_diff": "+190.8",
+      "avg_plies": 76.1
+    }
+  ],
+  "table4": [
+    {
+      "opponent": "Fairy-Stockfish Depth 1",
+      "games": 10,
+      "wdl": "1-6-3",
+      "score_pct": 40.0,
+      "elo_diff": "-70.4",
+      "avg_plies": 83.3
+    },
+    {
+      "opponent": "Fairy-Stockfish Depth 2",
+      "games": 10,
+      "wdl": "0-3-7",
+      "score_pct": 15.0,
+      "elo_diff": "-301.3",
+      "avg_plies": 68.2
+    },
+    {
+      "opponent": "Fairy-Stockfish Depth 3",
+      "games": 10,
+      "wdl": "0-8-2",
+      "score_pct": 40.0,
+      "elo_diff": "-70.4",
+      "avg_plies": 73.5
+    }
+  ]
+}
